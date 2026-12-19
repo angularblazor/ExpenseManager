@@ -1,4 +1,4 @@
-# Ledgerly Expense Manager
+# ExpenseManager — Ledgerly Expense Manager
 
 A full-stack personal expense tracker with a React dashboard, ASP.NET Core 10 API, PostgreSQL persistence, and Microsoft Entra ID single-tenant sign-in.
 
